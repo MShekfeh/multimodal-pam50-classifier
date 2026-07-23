@@ -1,0 +1,8 @@
+data/
+*.pt
+*.npy
+__pycache__/
+wandb/
+*.ipynb_checkpoints
+.DS_Store
+.pybiomart.sqlite
