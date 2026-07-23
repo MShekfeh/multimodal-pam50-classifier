@@ -26,7 +26,7 @@ PROMOTER_UPSTREAM   = 2000      # bp upstream of TSS to extract
 PROMOTER_DOWNSTREAM = 200       # bp downstream of TSS (captures core promoter)
 SEQ_LENGTH          = 200       # what DNABERT-2 was fine-tuned on in Project 2
 BATCH_SIZE          = 16        # sequences per DNABERT-2 forward pass
-GENOME_FASTA        = "data/hg38.fa"   # path to reference genome (downloaded below)
+GENOME_FASTA        = "data/hg38.fa"   # path to reference genome 
 MODEL_NAME          = "zhihan1996/DNABERT-2-117M"
 DATA_DIR            = Path("data")
 

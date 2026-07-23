@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Sat Jul 18 19:51:32 2026
+Created on Sat Jul 18 
 
 @author: marwa
 """
@@ -28,10 +28,10 @@ def verify_forward_pass():
     model = MultiModalPAM50Classifier(n_genes=n_genes, hidden_dim=256, num_heads=4)
 
     # Set to eval mode for the forward pass check
-    # (BatchNorm behaves differently in train vs eval — in eval it uses running stats)
+
     model.eval()
 
-    with torch.no_grad():  # no_grad disables gradient tracking — faster for inference
+    with torch.no_grad():
         outputs = model(fake_expression, fake_sequence_embedding)
 
     # Check output shapes
@@ -53,7 +53,7 @@ def verify_forward_pass():
     trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     print(f"\nTotal parameters:     {total_params:,}")
     print(f"Trainable parameters: {trainable_params:,}")
-    print("\n✓ Forward pass verified — architecture is correct")
+    print("\n Forward pass verified — architecture is correct")
 
 if __name__ == '__main__':
     verify_forward_pass()

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Mon Jul 20 11:21:19 2026
+Created on Mon Jul 20 
 
 @author: marwa
 """
@@ -53,7 +53,7 @@ def test_extraction():
               f"len={len(seq)}  N-fraction={n_frac:.3f}  "
               f"first20={seq[:20]}")
 
-    print("\n✓ Sequence extraction working correctly")
+    print("\n Sequence extraction working correctly")
     print("  Ready to run full pipeline on 996 genes")
 
 if __name__ == '__main__':
