@@ -164,9 +164,3 @@ python run\\\_umap.py
 * `figures/umap\\\_fused\\\_embeddings.png` — UMAP figure referenced above
 * `requirements.txt` — Python dependencies
 
-\---
-
-*Part of a 9-month genomics ML + complex systems portfolio.
-Companion blog post: "What Does a Multi-modal Genomics Model Learn That
-Neither Branch Learns Alone?"*
-
